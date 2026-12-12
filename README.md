@@ -15,7 +15,7 @@ Learning, building and breaking things until they work.
 ## 🌍 Languages
 
 - 🇪🇸 **Spanish** — Native
-- 🏴 **Galician** — Native
+- GA **Galician** — Native
 - 🇬🇧 **English** — C1 · Anglia Certificate
 - 🇫🇷 **French** — B1 · DELF (République française)
 - 🇫🇷 **German** — A1 · UDC  MCER
